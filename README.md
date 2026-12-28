@@ -118,6 +118,16 @@ echo "Hello"
 whoami
 ```
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=abdullah-al-faahim%2Fgitbash-commands&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=abdullah-al-faahim/gitbash-commands&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=abdullah-al-faahim/gitbash-commands&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=abdullah-al-faahim/gitbash-commands&type=date&legend=top-left" />
+ </picture>
+</a>
+
 ## 📜 License
 This cheat sheet is open-source and free to use under the [MIT License](https://mit-license.org/).
 
